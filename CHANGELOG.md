@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Updated the Marketplace extension icon (`images/icon.png`).
+
 ## 0.3.9
 
 - The regular release of pre-release [0.3.8](CHANGELOG.md#038), with the same code. New on the regular channel: the
