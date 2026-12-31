@@ -8,6 +8,8 @@ Use complete files from a Git repository, or explicitly review just the patch hu
 The **Patch Reviews** panel in the Explorer keeps the repository, base, file list, and review checklist alongside
 the diff. The extension stays read-only and offline.
 
+For a short overview of why and how View Patch was built, see the [LinkedIn walkthrough article](https://www.linkedin.com/pulse/vscode-view-patch-extension-waddah-moghram-ph-d--e4wec/).
+
 ## Open a patch
 
 - Right-click a patch in the Explorer and choose **Open Patch as Changes**.
